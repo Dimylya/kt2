@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="search-form">
+        <input id="search-input" placeholder="Введите название">
+    </form>
+
+    <select id="category-select">
+        <option value="">Все категории</option>
+    </select>
+
+    <select id="sort-select">
+        <option value="">Без сортировки</option>
+        <option value="price-asc">Цена по убыванию</option>
+        <option value="price-desc">Цена по возрастанию</option>
+        <option value="rating-asc">Рейтинг по убыванию</option>
+        <option value="rating-desc">Рейтинг по возрастанию</option>
+    </select>
+
+    <button id="reset-btn">Сбросить фильтры</button>
+
+    <main class="main">
+        <p id="loading"></p>
+        <button id="loadMore">Загрузить еще</button>
+    </main>
+
+    <div id="modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); align-items:center; justify-content:center;">
+        <div style="background:#fff; padding:20px; max-width:500px; border-radius:8px; position:relative;">
+            <button id="modal-close" style="position:absolute; top:6px; right:10px; font-size:20px; cursor:pointer;">×</button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
